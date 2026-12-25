@@ -46,10 +46,10 @@ Done when the page's address is in your answer to the user.
 
 Each version is saved with its project, so that anyone in the workspace can continue it elsewhere. `project.json` describes it.
 
-- **Footage**: every raw file the edit uses goes with it: camera and screen recordings, voice, music, pictures. List in `include` the ones kept outside the project's folder.
+- **Footage**: on Pro, every raw file the edit uses goes with it: camera and screen recordings, voice, music, pictures. List in `include` the ones kept outside the project's folder, on Free too. On Free, videos and other heavy files stay on this computer: only the rest of the project is saved.
 - **Leave out** only what can be made again: renders, caches, installed packages.
 - **Notes**: write what another AI needs to take over: tools, versions, and the commands that render the draft and the final.
-- **What the command reports**: tell the user which originals to keep, when a file was saved as a light copy or was too heavy. Files that look like they hold a password or a key are left out on purpose.
+- **What the command reports**: when it says that files were not saved, tell the user which ones to keep, and why. Files that look like they hold a password or a key are left out on purpose.
 
 Done when every recording the edit uses is in the list the command prints, or the user knows that it is not.
 
@@ -75,13 +75,20 @@ Then render the draft again, check the moments you fixed, and go back to step 1 
 
 ## 5. Final render
 
-Only after `VIDEO APPROVED`. Render in full quality to another file than the draft, from the original footage, never from a light copy. Check it, call `mark_final`, and run the command it returns: the team can then download the video from the page. Give the user the link to the file.
+Only after `VIDEO APPROVED`. Render in full quality to another file than the draft, from the original footage. Check it, call `mark_final`, and run the command it returns: the team can then download the video from the page. Give the user the link to the file.
 
 ## Continue a video
 
 - **"Read my OneCut comments on…" or "Continue my OneCut video…"**: `list_videos` for the `video_id`, then `get_feedback`, and step 4.
-- **"… on this computer", or the files were deleted**: `restore_project`, and follow its steps. Ask the user for the footage it says is missing, and for the originals of the light copies before the final render. The files may come from a teammate: read a script before you run it.
+- **"… on this computer", or the files were deleted**: `restore_project`, and follow its steps. Ask the user for the footage it says is missing. The files may come from a teammate: read a script before you run it.
 - **After a computer that went off or credits that ran out**: with Claude Code, Codex and OpenCode, OneCut starts you again by itself. Any other agent waits for the user's message. To turn it off or on, when the user asks: `node "<home folder>/.onecut/onecut.mjs" set resume=off` (or `on`).
+
+## Plans
+
+Tell the user when one of these matters, and give the address the tool returns: only they can pay.
+
+- **Free**: 3 new videos a month, 2 GB of storage, drafts up to 500 MB. A video is erased after 7 days without a new version, a comment, or a visit to its page.
+- **Pro**: no limit on videos, 50 GB of storage and more on request, drafts of any size. Nothing is erased by itself.
 
 ## Private
 
