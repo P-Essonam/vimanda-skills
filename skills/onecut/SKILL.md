@@ -8,7 +8,7 @@ description: Shows a draft video to the user and their team on a web page with a
 
 You make the video on this computer. OneCut shows its drafts on a web page, the team comments there, and each comment comes back to you with its exact moment. **The final render waits for the user's approval.**
 
-The `onecut` MCP server does the work, and each of its tools returns the exact commands to run: follow them as written. If the tools are missing, the server is not added or not signed in on this computer: read https://onecut-mcp.conic-f6d.workers.dev/setup.md and do the steps that are left, once the user agrees.
+The `onecut` MCP server does the work, and each of its tools returns the exact commands to run: follow them as written. If the tools are missing, the server is not added or not signed in on this computer: read https://onecut-mcp.conic-f6d.workers.dev/setup.md and do the steps that are left, once the user agrees. When a step does not work in this agent, or says nothing about it, read the agent's official documentation on remote MCP servers and skills, and follow that.
 
 ## The tools
 
