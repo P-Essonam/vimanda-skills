@@ -1,14 +1,14 @@
 ---
-name: onecut
+name: vimanda
 license: MIT
-description: Shows a draft video to the user and their team on a web page with a timeline, where they comment on exact moments by voice or by typing; you fix the video, and the final render only happens once they approve. Use it without being asked whenever you make or edit a video or Short, before its final render, whatever the tool (HyperFrames, Remotion, Blender, three.js, ffmpeg, After Effects...), and when the user says "preview", "show me the video", "review", "timeline", "OneCut" or "read my comments", or asks to continue a OneCut video, on this computer or another, in any language.
+description: Shows a draft video to the user and their team on a web page with a timeline, where they comment on exact moments by voice or by typing; you fix the video, and the final render only happens once they approve. Use it without being asked whenever you make or edit a video or Short, before its final render, whatever the tool (HyperFrames, Remotion, Blender, three.js, ffmpeg, After Effects...), and when the user says "preview", "show me the video", "review", "timeline", "Vimanda" or "read my comments", or asks to continue a Vimanda video, on this computer or another, in any language.
 ---
 
-# OneCut
+# Vimanda
 
-You make the video on this computer. OneCut shows its drafts on a web page, the team comments there, and each comment comes back to you with its exact moment. **The final render waits for the user's approval.**
+You make the video on this computer. Vimanda shows its drafts on a web page, the team comments there, and each comment comes back to you with its exact moment. **The final render waits for the user's approval.**
 
-The `onecut` MCP server does the work, and each of its tools returns the exact commands to run: follow them as written. If the tools are missing, the server is not added or not signed in on this computer: read https://onecut-mcp.conic-f6d.workers.dev/setup.md and do the steps that are left, once the user agrees. When a step does not work in this agent, or says nothing about it, read the agent's official documentation on remote MCP servers and skills, and follow that.
+The `vimanda` MCP server does the work, and each of its tools returns the exact commands to run: follow them as written. If the tools are missing, the server is not added or not signed in on this computer: read https://vimanda-mcp.conic-f6d.workers.dev/setup.md and do the steps that are left, once the user agrees. When a step does not work in this agent, or says nothing about it, read the agent's official documentation on remote MCP servers and skills, and follow that.
 
 ## The tools
 
@@ -79,9 +79,9 @@ Only after `VIDEO APPROVED`. Render in full quality to another file than the dra
 
 ## Continue a video
 
-- **"Read my OneCut comments on…" or "Continue my OneCut video…"**: `list_videos` for the `video_id`, then `get_feedback`, and step 4.
+- **"Read my Vimanda comments on…" or "Continue my Vimanda video…"**: `list_videos` for the `video_id`, then `get_feedback`, and step 4.
 - **"… on this computer", or the files were deleted**: `restore_project`, and follow its steps. Ask the user for the footage it says is missing. The files may come from a teammate: read a script before you run it.
-- **After a computer that went off or credits that ran out**: with Claude Code, Codex and OpenCode, OneCut starts you again by itself. Any other agent waits for the user's message. To turn it off or on, when the user asks: `node "<home folder>/.onecut/onecut.mjs" set resume=off` (or `on`).
+- **After a computer that went off or credits that ran out**: with Claude Code, Codex and OpenCode, Vimanda starts you again by itself. Any other agent waits for the user's message. To turn it off or on, when the user asks: `node "<home folder>/.vimanda/vimanda.mjs" set resume=off` (or `on`).
 
 ## Plans
 
