@@ -1,5 +1,6 @@
 ---
 name: onecut
+license: MIT
 description: Shows a draft video to the user and their team on a web page with a timeline, where they comment on exact moments by voice or by typing; you fix the video, and the final render only happens once they approve. Use it without being asked whenever you make or edit a video or Short, before its final render, whatever the tool (HyperFrames, Remotion, Blender, three.js, ffmpeg, After Effects...), and when the user says "preview", "show me the video", "review", "timeline", "OneCut" or "read my comments", or asks to continue a OneCut video, on this computer or another, in any language.
 ---
 
