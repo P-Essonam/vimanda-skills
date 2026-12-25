@@ -12,7 +12,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - run: |
           curl -fsSL --retry 3 https://onecut-mcp.conic-f6d.workers.dev/skill.md -o /tmp/skill.md
           # An error page must never replace the skill.
