@@ -57,7 +57,7 @@ Done when every recording the edit uses is in the list the command prints, or th
 
 Run `wait`. What follows depends on its answer:
 
-- It says that the comments will arrive in the chat: end your turn.
+- It says that the comments will arrive in the chat: end your turn. A message then asks you to read them with `get_feedback`.
 - It prints comments: the user does not see that output, so start your reply with the list.
 - Your agent cannot be woken up by a background command: call `get_feedback` with `wait_seconds`, or read when the user says "read my comments".
 
