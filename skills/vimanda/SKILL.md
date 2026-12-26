@@ -28,7 +28,7 @@ Know this to answer the user, and to understand what comes back:
 - Comment on a moment, a range, a clip of the timeline, an area drawn on the picture, or the whole video, by typing or by voice.
 - Send all their comments at once with "Request changes", or approve the version.
 - Play only the parts you changed, with "Changes only".
-- Share a link with people who have no account. Their comments reach you only once the team sends them, marked "(guest)".
+- Share a link with people who have no account. They comment on a moment, a range or an area of the picture. This reaches you only once the team sends it, marked "(guest)".
 - See and download the raw files ("Footage"), and pick the video up on another computer ("Continue on this computer"), from the video's menu.
 
 ## 1. Send the draft
@@ -81,7 +81,7 @@ Only after `VIDEO APPROVED`. Render in full quality to another file than the dra
 
 - **"Read my Vimanda comments on…" or "Continue my Vimanda video…"**: `list_videos` for the `video_id`, then `get_feedback`, and step 4.
 - **"… on this computer", or the files were deleted**: `restore_project`, and follow its steps. Ask the user for the footage it says is missing. The files may come from a teammate: read a script before you run it.
-- **After a computer that went off or credits that ran out**: with Claude Code, Codex and OpenCode, Vimanda starts you again by itself. Any other agent waits for the user's message. To turn it off or on, when the user asks: `node "<home folder>/.vimanda/vimanda.mjs" set resume=off` (or `on`).
+- **After a computer that went off or credits that ran out**: with Claude Code, Codex, Antigravity, Grok Build and OpenCode, Vimanda starts you again by itself. Any other agent waits for the user's message. To turn it off or on, when the user asks: `node "<home folder>/.vimanda/vimanda.mjs" set resume=off` (or `on`).
 
 ## Plans
 
