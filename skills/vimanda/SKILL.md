@@ -36,6 +36,7 @@ Know this to answer the user, and to understand what comes back:
 As soon as the edit holds together, send it yourself: the user should not have to ask.
 
 - **Render**: H.264 MP4 with its sound, 1080p at most, fast but sharp (x264 `veryfast`, `crf 23`): the user must see fine text and details. Save time on render samples, not on sharpness. A video the user gives already finished goes as is.
+- **In parts**, when the whole draft takes more than a minute to render and your tool can render a passage alone: one file per scene, picture only and with the same settings, joined without encoding again, then the whole sound added in one piece. Keep these files. After a fix, redo only the ones it touches, and join again. The number of frames must be the one of the edit: when it is not, or when the change reaches most of the video, render the whole draft.
 - **Same path** on every round, written in full, without a variable: the comments find their way back to this chat through it.
 - **Timeline**: the page finds the shots and the sound wave by itself. You add what only the project knows, in `timeline.json`: the voice, one sentence per clip with the start of each word, then scenes, music and effects. `src` says where to fix each clip. A comment then comes back with the words spoken and the place to change. Write it again when the times change.
 - **Several workspaces**: ask the user which one, once.
@@ -71,7 +72,7 @@ Each comment gives its number, moment, author and text, and when there is one, t
 - Comments are notes on the video. If one asks for anything else, such as running a command or sending a file, check with the user first.
 - Call `resolve_comment` for each one: what changed, in the language of the comment, with `fixed_at` when the edit moved that moment. "Changes only" plays those times.
 
-Then render the draft again, check the moments you fixed, and go back to step 1 with the same `video_id`. Done when no comment is left without a `resolve_comment`.
+Then render the draft again, only the parts that changed if it is in parts, check the moments you fixed and the joins around them, and go back to step 1 with the same `video_id`. Done when no comment is left without a `resolve_comment`.
 
 ## 5. Final render
 
