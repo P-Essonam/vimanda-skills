@@ -88,8 +88,8 @@ Only after `VIDEO APPROVED`. Render in full quality to another file than the dra
 
 Tell the user when one of these matters, and give the address the tool returns: only they can pay.
 
-- **Free**: 2 videos in total, deleted ones included, 2 people, 2 GB of storage. A video is erased after 7 days without a new version, a comment, or a visit to its page. Each person has one free workspace: any other they create needs Pro.
-- **Pro**: $12 a month or $108 a year, no limit on videos, 100 GB of storage and more on request. Nothing is erased by itself.
+- **Free**: 2 videos in total, deleted ones included, 2 people, 2 GB of storage, 3 minutes of voice comments a month. A video is erased after 7 days without a new version, a comment, or a visit to its page. Each person has one free workspace: any other they create needs Pro.
+- **Pro**: $12 a month or $108 a year, no limit on videos, 100 GB of storage and more on request, 1 hour of voice comments a month. Nothing is erased by itself.
 
 ## Private
 
