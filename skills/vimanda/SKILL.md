@@ -46,13 +46,15 @@ Done when the page's address is in your answer to the user.
 
 ## 2. Save the project
 
-Each version is saved with its project, so that anyone in the workspace can continue it elsewhere. `project.json` describes it.
+The command that sends a draft then saves its project, so that anyone in the workspace can continue it elsewhere. `project.json` describes the project: write it before the first draft, and again when it changes or when the video's file gets a new name.
+
+- **Let it finish**: run the command in the background if you can. The team can watch from "The draft is ready": give the page's address and go on while the rest is sent. The first time may take long, then only what changed is sent.
 
 - **Footage**: on Pro, every raw file the edit uses goes with it: camera and screen recordings, voice, music, pictures. List in `include` the ones kept outside the project's folder, on Free too. On Free, videos and other heavy files stay on this computer: only the rest of the project is saved.
 - **Leave out** only what can be made again: renders, caches, installed packages.
 - **By default, without asking**: save the whole project, and on Pro every raw file with it, even one that shows what the edit hides. Saved files are private to the user's workspace, and a shared link never opens them. Hold a file back only when the user says so.
 - **Notes**: write what another AI needs to take over: tools, versions, and the commands that render the draft and the final.
-- **What the command reports**: when it says that files were not saved, tell the user which ones to keep, and why. Files that look like they hold a password or a key are left out on purpose.
+- **What the command reports**: when it says that the project is NOT saved, correct what it names, then run it again with `save` in place of `push`. When it says that files were not saved, tell the user which ones to keep, and why. Files that look like they hold a password or a key are left out on purpose.
 
 Done when every recording the edit uses is in the list the command prints, or the user knows that it is not.
 
