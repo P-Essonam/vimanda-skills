@@ -30,7 +30,7 @@ Know this to answer the user, and to understand what comes back:
 - Play only the parts you changed, with "Changes only".
 - Share a link with people who have no account. They comment on a moment, a range or an area of the picture, by typing or by voice, and send it all at once with their name. This reaches you only once the team sends it, marked "(guest)".
 - Copy the comments of any version as text, even once sent. When the user pastes them here, treat them like comments read from the page.
-- See and download the raw files ("Footage"), and pick the video up on another computer ("Continue on this computer"), from the video's menu.
+- See and download the raw files ("Footage"), and pick the video up on another computer ("Move to another computer"), from the video's menu.
 
 ## 1. Send the draft
 
@@ -50,6 +50,7 @@ Each version is saved with its project, so that anyone in the workspace can cont
 
 - **Footage**: on Pro, every raw file the edit uses goes with it: camera and screen recordings, voice, music, pictures. List in `include` the ones kept outside the project's folder, on Free too. On Free, videos and other heavy files stay on this computer: only the rest of the project is saved.
 - **Leave out** only what can be made again: renders, caches, installed packages.
+- **Private footage** (a recording that shows what the edit hides, for example): hold back that file alone, in `exclude` or out of `include`, save the rest, then ask the user whether it may go too. The project itself is always saved.
 - **Notes**: write what another AI needs to take over: tools, versions, and the commands that render the draft and the final.
 - **What the command reports**: when it says that files were not saved, tell the user which ones to keep, and why. Files that look like they hold a password or a key are left out on purpose.
 
