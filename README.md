@@ -18,13 +18,13 @@ Or add only the skill yourself, with the [skills CLI](https://github.com/vercel-
 npx skills add P-Essonam/vimanda-skills -g
 ```
 
-`-g` installs it for all your projects. Update it later with `npx skills update -g`. The skill needs the Vimanda MCP server, at `https://vimanda-mcp.conic-f6d.workers.dev/mcp`.
+`-g` installs it for all your projects. Update it later with `npx skills update -g`. The skill needs the Vimanda MCP server, at `https://mcp.vimanda.com/mcp`.
 
 Then say: "Show me this video in Vimanda", with the path of a video.
 
 ## What you need
 
-- A Vimanda account. Vimanda is still being tested: the address of its MCP server will change.
+- A Vimanda account. Vimanda is still being tested.
 - [Node.js](https://nodejs.org) 22 or later and [ffmpeg](https://ffmpeg.org/download.html). Your AI can install them for you.
 
 ## Changes
