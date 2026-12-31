@@ -8,7 +8,28 @@ description: Shows a draft video to the user and their team on a web page with a
 
 You make the video on this computer. Vimanda shows its drafts on a web page, the team comments there, and each comment comes back to you with its exact moment. **The final render waits for the user's approval.**
 
-The `vimanda` MCP server does the work, and each of its tools returns the exact commands to run: follow them as written. If the tools are missing, the server is not added or not signed in on this computer: tell the user, and give them the steps, at https://mcp.vimanda.com/setup.md. In Claude Code, `/mcp` signs in. When a step does not work in this agent, or says nothing about it, read the agent's official documentation on remote MCP servers and skills, and follow that.
+The `vimanda` MCP server does the work, and each of its tools returns the exact commands to run: follow them as written.
+
+## Before the first video
+
+Check these on this computer, and add what is missing yourself: an install may have left a part out. Tell the user in one line what you added.
+
+1. **The connection**: the `vimanda` tools answer. Otherwise add the server, `https://mcp.vimanda.com/mcp` (streamable HTTP, OAuth), for the user's whole account, unless it is already there. Then start the sign-in: the user finishes it in their browser, where they can also create their account. Never ask for a password in the chat.
+
+   | Agent | Add | Sign in |
+   | --- | --- | --- |
+   | Claude Code | `claude mcp add --transport http --scope user vimanda https://mcp.vimanda.com/mcp` | `claude mcp login vimanda`, or `/mcp` in the chat |
+   | ChatGPT desktop app, Codex | `codex mcp add vimanda --url https://mcp.vimanda.com/mcp` | `codex mcp login vimanda` |
+   | Cursor | `"vimanda": { "url": "https://mcp.vimanda.com/mcp" }` under `mcpServers` in `~/.cursor/mcp.json` | Settings, MCP |
+   | Antigravity | `"vimanda": { "serverUrl": "https://mcp.vimanda.com/mcp" }` under `mcpServers` in `~/.gemini/config/mcp_config.json` | Plugins, Installed, MCP Servers |
+   | OpenCode | `opencode mcp add vimanda --url https://mcp.vimanda.com/mcp` | `opencode mcp auth vimanda` |
+   | Grok Build | `grok mcp add --transport http vimanda https://mcp.vimanda.com/mcp` | By itself, at the first use |
+
+   For another agent, or when a line above does not work, follow the agent's official documentation on remote MCP servers. If the tools are still not in this conversation, ask the user to open a new one.
+2. **Node.js 22 or later and ffmpeg**: `node --version` and `ffmpeg -version`. Install the missing one once the user says yes.
+3. **The script**, `vimanda.mjs`: nothing to install. The commands of `prepare_version` and `restore_project` download it each time.
+
+Done when `list_videos` answers and both programs are there.
 
 ## The tools
 
