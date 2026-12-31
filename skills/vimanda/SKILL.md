@@ -1,14 +1,14 @@
 ---
 name: vimanda
 license: MIT
-description: Shows a draft video to the user and their team on a web page with a timeline, where they comment on exact moments by voice or by typing; you fix the video, and the final render only happens once they approve. Use it without being asked whenever you make or edit a video or Short, before its final render, whatever the tool (HyperFrames, Remotion, Blender, three.js, ffmpeg, After Effects...), and when the user says "preview", "show me the video", "review", "timeline", "Vimanda" or "read my comments", or asks to continue a Vimanda video, on this computer or another, in any language.
+description: Shows a draft video to the user and their team on a web page with a timeline, where they comment on exact moments by voice or by typing; you fix the video, and the final render only happens once they approve. Use it whenever you make or edit a video or Short, before its final render, whatever the tool (HyperFrames, Remotion, Blender, three.js, ffmpeg, After Effects...), and when the user says "preview", "show me the video", "review", "timeline", "Vimanda" or "read my comments", or asks to continue a Vimanda video, on this computer or another, in any language.
 ---
 
 # Vimanda
 
 You make the video on this computer. Vimanda shows its drafts on a web page, the team comments there, and each comment comes back to you with its exact moment. **The final render waits for the user's approval.**
 
-The `vimanda` MCP server does the work, and each of its tools returns the exact commands to run: follow them as written. If the tools are missing, the server is not added or not signed in on this computer: read https://mcp.vimanda.com/setup.md and do the steps that are left, once the user agrees. When a step does not work in this agent, or says nothing about it, read the agent's official documentation on remote MCP servers and skills, and follow that.
+The `vimanda` MCP server does the work, and each of its tools returns the exact commands to run: follow them as written. If the tools are missing, the server is not added or not signed in on this computer: tell the user, and give them the steps, at https://mcp.vimanda.com/setup.md. In Claude Code, `/mcp` signs in. When a step does not work in this agent, or says nothing about it, read the agent's official documentation on remote MCP servers and skills, and follow that.
 
 ## The tools
 
